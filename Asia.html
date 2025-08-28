@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html>
+<title> Art Gallery</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="Gallery.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+body,h1,h2,h3,h4,h5,h6 {font-family: "Lato", sans-serif}
+.Art-bar,h1,button {font-family: "Montserrat", sans-serif}
+.fa-anchor,.fa-coffee {font-size:200px}
+	
+	.dropdown {
+  float: left;
+  overflow: hidden;
+}
+
+.dropdown .dropbtn {
+  font-size: 16px;  
+  border: none;
+  outline: none;
+  color: black;
+  padding: 14px 16px;
+  background-color: white;
+  font-family: inherit;
+  margin: 0;
+}
+
+.navbar a:hover, .dropdown:hover .dropbtn {
+  background-color: white;
+	color: black
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f6c5c5;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  float: none;
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.dropdown-content a:hover {
+  background-color: #8fd3fe;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+.slider {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 25px;
+  background: #d3d3d3;
+  outline: none;
+  opacity: 0.7;
+  -webkit-transition: .2s;
+  transition: opacity .2s;
+}
+
+.slider:hover {
+  opacity: 1;
+}
+
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 25px;
+  height: 25px;
+  background: #04AA6D;
+  cursor: pointer;
+}
+
+.slider::-moz-range-thumb {
+  width: 25px;
+  height: 25px;
+  background: #04AA6D;
+  cursor: pointer;
+}
+	
+	
+	/* Slideshow container */
+.slideshow-container {
+  max-width: 1000px;
+  position: relative;
+  margin: auto;
+}
+
+/* Next & previous buttons */
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 80%;
+  width: auto;
+  padding: 16px;
+  margin-top: -22px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+/* Caption text */
+.text {
+  color: #f2f2f2;
+  font-size: 15px;
+  position: absolute;
+
+  width: 100%;
+  text-align: center;
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+/* The dots/bullets/indicators */
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+  background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+  -webkit-animation-name: fade;
+  -webkit-animation-duration: 1.5s;
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@-webkit-keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+@keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+/* On smaller screens, decrease text size */
+@media only screen and (max-width: 300px) {
+  .prev, .next,.text {font-size: 11px}
+}
+</style>
+<body>
+
+<!-- Navbar -->	
+<div class="Art-top">
+	  <div class="Art-bar Art-red Art-card Art-left-align Art-large">
+		  <a class="Art-bar-item Art-button Art-hide-medium Art-hide-large Art-right Art-padding-large Art-hover-white Art-large Art-red" href="javascript:void(0);" onclick="myFunction()" title="Toggle Navigation Menu"><i class="fa fa-bars"></i></a>
+    <a href="Home%20Page.html" class="Art-bar-item Art-button Art-hide-small Art-padding-large Art-hover-white">Home</a>
+		  <div class="dropdown">
+    <button class="dropbtn Art-hide-small" style="width:160.1px"><text style="font-size:16.5px">Art Gallery</text>          
+      <i class="fa fa-caret-down"></i>
+    </button>
+    <div class="dropdown-content">
+		 <a href="Asia.html">Asia</a>
+		<a href="Europe.html">Europe</a>
+      <a href="North%20America.html">America</a>
+		<a href="North%20America.html">Oceania</a>
+		<a href="North%20America.html">Africa</a>
+    </div>
+  </div> 
+  <a href="Art%20Exhibitions.html" class="Art-bar-item Art-button Art-hide-small Art-padding-large Art-hover-white">Exhibtions</a>
+		  <a href="About.html" class="Art-bar-item Art-button Art-hide-small Art-padding-large Art-hover-white">About</a>
+		  <a href="Contact%20us.html" class="Art-bar-item Art-button Art-hide-small Art-padding-large Art-hover-white">Contact</a>
+		    
+  
+</div>
+	</div>
+
+  <!-- Navbar on small screens -->
+  <div id="navDemo" class="Art-bar-block Art-white Art-hide Art-hide-large Art-hide-medium">
+    <a href="Home%20Page.html" class="Art-bar-item Art-button Art-padding-large">Home</a>
+	      <a href="Home%20Page.html" class="Art-bar-item Art-button Art-padding-large">Home</a>
+    <a href="" class="Art-bar-item Art-button Art-padding-large">Art Gallery</a>
+    <a href="Art%20Exhibitions.html" class="Art-bar-item Art-button Art-padding-large">Exhibitions</a>
+    <a href="About.html" class="Art-bar-item Art-button Art-padding-large">About</a>
+	<a href="Contact%20us.html" class="Art-bar-item Art-button Art-padding-large">Contact us</a>
+  </div>
+
+<!-- Header -->
+	
+
+	<div class="mySlides fade">   <div class="numbertext">1 / 4</div>
+  <img src="https://www.chinadaily.com.cn/culture/art/img/attachement/bmp/site1/20140917/00221917dec41583998f01.bmp" alt="Birds in four seasons" style="width:100%; height:900px">
+  <div class="text Art-display-middle">
+	 <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br>
+	   <h1 class="Art-margin Art-jumbo">ASIAN ART</h1>
+  <p class="Art-xlarge">Celebrating beautiful Artworks from the most populated continent in the world this International day!</p>
+		</div> </div>
+
+<div class="mySlides fade">
+  <div class="numbertext">2 / 4</div>
+  <img src="https://cdn.kastatic.org/ka-perseus-images/0fa590c2cb9292cd16a061cf42cdca9d4b62013f.jpg" style="width:100%; height:900px">
+  <div class="text Art-display-middle">
+	  <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br>
+	   <h1 class="Art-margin Art-jumbo">ASIAN ART</h1>
+  <p class="Art-xlarge">Celebrating beautiful Artworks from the most populated continent in the world this International day!</p>
+</div> </div>
+		
+<div class="mySlides fade">
+  <div class="numbertext">3 / 4</div>
+  <img src="https://artdiscovery.info/wp-content/uploads/2013/07/3-IMG_0698.jpg" style="width:100%; height: 900px">
+  <div class="text Art-display-middle">
+	  <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br>
+	   <h1 class="Art-margin Art-jumbo">ASIAN ART</h1>
+  <p class="Art-xlarge">Celebrating beautiful Artworks from the most populated continent in the world this International day!</p>
+</div></div>
+
+<div class="mySlides fade">
+  <div class="numbertext">4 / 4</div>
+  <img src="https://castlefinearts.com/artworks/2794_Fujiyama.jpg" style="width:100%; height: 900px">
+  <div class="text Art-display-middle">
+	  	<br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br>
+	  
+	  <h1 class="Art-margin Art-jumbo">ASIAN ART</h1>
+  <p class="Art-xlarge">Celebrating beautiful Artworks from the most populated continent in the world this International day!</p></div>
+	</div> </div>
+
+
+<a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+<a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+
+<br>
+
+<div style="text-align:center ">
+  <span class="dot" onclick="currentSlide(1)"></span> 
+  <span class="dot" onclick="currentSlide(2)"></span> 
+  <span class="dot" onclick="currentSlide(3)"></span> 
+  <span class="dot" onclick="currentSlide(4)"></span> 
+	
+</div>
+<br>
+<script>
+var slideIndex = 1;
+showSlides(slideIndex);
+
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+  var i;
+  var slides = document.getElementsByClassName("mySlides");
+  var dots = document.getElementsByClassName("dot");
+  if (n > slides.length) {slideIndex = 1}    
+  if (n < 1) {slideIndex = slides.length}
+  for (i = 0; i < slides.length; i++) {
+      slides[i].style.display = "none";  
+  }
+  for (i = 0; i < dots.length; i++) {
+      dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";  
+  dots[slideIndex-1].className += " active";
+}
+	
+
+function showSlides() {
+  var i;
+  var slides = document.getElementsByClassName("mySlides");
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";
+  }
+  slideIndex++;
+  if (slideIndex > slides.length) {slideIndex = 1}
+  slides[slideIndex-1].style.display = "block";
+  setTimeout(showSlides, 3000); // Change image every 2 seconds
+}
+</script>
+
+
+ 
+	
+<!-- First Grid -->
+<div class="Art-row-padding Art-light-grey Art-padding-64 Art-container">
+  <div class="Art-content">
+    <div class="Art-third Art-center">
+    </div>
+
+<h1><img src="https://i1.wp.com/www.pnglib.com/wp-content/uploads/2021/02/asia-map-gradient-png_6025a04a967cf.png?fit=400%2C323&amp;ssl=1" alt="Orange Asia Map | PNGlib – Free PNG Library" jsaction="load:XAeZkd;" jsname="HiaYvf" class="n3VNCb" data-noaft="1" style="width: 200px; height: 161px; margin-right:30px;" style="text-align:right" img align="left"> Asian Artworks</h1>
+	<h5> Western artists stand as humans looking at nature; Asian artist try to be in nature. You become one with nature rather than painting a portrait of it. That is the big shift. - Brice Marden </h5>
+      <p class="Art-text-grey"> Scroll below to indulge into the elegant artwork of Asia</p>
+	</div>
+	</div>
+     
+	
+<!-- Second Grid -->
+<div class="Art-row-padding Art-padding-64 Art-container">
+  <div class="Art-content"
+	   <div class="Art-row-padding">
+    <div class="Art-third Art-container Art-margin-bottom">
+		<img src="https://cdn.theculturetrip.com/wp-content/uploads/2012/01/hokusai.jpg" alt="The Great Wave of Kangawa" jsaction="load:XAeZkd;" jsname="HiaYvf" class="n3VNCb" data-noaft="1" style="width: 100%; margin-top:0px; margin-bottom:10px" onclick="onClick(this)" class="Art-hover-opacity">
+      <div class="Art-container Art-light-grey">
+        <p><b>Under the Great Wave of Kangawa</b></p>
+        <p>The Great Wave off Kanagawa is one of the most famous examples of Japanese art in the world. The wave is about to strike the boats as if it were an enormous monster, one which seems to symbolise the irresistible force of nature and the weakness of humans</p>
+		  <p><button class="Art-button Art-padding-large Art-white Art-border"><b><a href="https://www.artic.edu/artworks/24645/under-the-wave-off-kanagawa-kanagawa-oki-nami-ura-also-known-as-the-great-wave-from-the-series-thirty-six-views-of-mount-fuji-fugaku-sanjurokkei" target="_blank">READ MORE »</a></b></button></p>
+      </div>
+    </div>
+    <div class="Art-third Art-container Art-margin-bottom">
+<img src="https://www.chinadaily.com.cn/culture/art/img/attachement/bmp/site1/20140917/00221917dec41583998f01.bmp" alt="Birds in four seasons" jsaction="load:XAeZkd;" jsname="HiaYvf" class="n3VNCb" data-noaft="1" style="width: 100%; margin-top:10px; margin-bottom:10px" class="Art-hover-opacity" onclick="onClick(this)" >
+      <div class="Art-container Art-light-grey">
+        <p><b>Birds in Four Seasons</b></p>
+        <p>Flowers and birds were favorite subjects of paintings in ancient China, offering a kind of special aesthetic interest. This particular painting, originating from the Tang Dynasty, represents the hidden flora treasured within the vast and beautiful lands of China during different seasons. </p>
+		  <p><button class="Art-button Art-padding-large Art-white Art-border"><b><a href="https://www.kyohaku.go.jp/eng/syuzou/meihin/suibokuga/item05.html#:~:text=This%20work%20was%20originally%20installed,Motonobu%20(1476%2D1559)." target="_blank">READ MORE »</a></b></button></p>
+      </div>
+    </div>
+    <div class="Art-third Art-container">
+      <img src="https://www.comuseum.com/wp-content/uploads/2016/01/qingming_qing-court_part-800x500.jpg" alt="Along the River during the Qingming Festival – China Online Museum" jsaction="load:XAeZkd;" jsname="HiaYvf" class="n3VNCb" data-noaft="1" style="width: 100%; margin-top:10px; margin-bottom:8px" class="Art-hover-opacity">
+      <div class="Art-container Art-light-grey">
+        <p><b>Spring Festival on the river</b></p>
+        <p>The theme of this symbolic painiting was to capture the liveliness and spirit involved during this annual event by displaying the ceremonial proceedings. The chinese artist sophisticated detail and precision in each scene of the setting adds a unique and creative edge.</p>
+		  <p><button class="Art-button Art-padding-large Art-white Art-border"><b><a href="" target="_blank">READ MORE »</a></b></button></p>
+      </div>
+    </div>
+  </div>
+    </div>
+
+    <div class="Art-third Art-center">
+    </div>
+  </div>
+	
+<!-- Third Grid -->
+	<div class="Art-row-padding Art-light-grey Art-padding-64 Art-container">
+  <div class="Art-content">
+<div class="Art-row-padding">
+    <div class="Art-third Art-container Art-margin-bottom">
+		<img src="https://cdn.kastatic.org/ka-perseus-images/0fa590c2cb9292cd16a061cf42cdca9d4b62013f.jpg" alt="Zhou Fang, Ladies Wearing Flowers in Their Hair (article) | Khan Academy" jsaction="load:XAeZkd;" jsname="HiaYvf" class="n3VNCb" data-noaft="1" style="width: 100%; margin-top:0px; margin-bottom:0px" class="Art-hover-opacity">
+      <div class="Art-container Art-white">
+        <p><b>Noble ladies in Tang dynasty</b></p>
+        <p>In this ancient piece of art, the artist focused upon the grace, beauty, and honorable life that Chinese women of high status were known for during the Tang Dynasty. This paitning among others were key to pave the social structure and encourage woman participation.</p>
+		  <p><button class="Art-button Art-padding-large Art-light-grey Art-border"><b><a href="" target="_blank">READ MORE »</a></b></button></p>
+      </div>
+    </div>
+    <div class="Art-third Art-container Art-margin-bottom">
+		<img src="https://www.tripchinaguide.com/public/upload/photo/top-10-ancient-chinese-paintings/img_658_d20130311225607.jpg" alt="Five Oxen - Top 10 Ancient Chinese Paintings, Traditional Chinese Paintings  Pictures" jsaction="load:XAeZkd;" jsname="HiaYvf" class="n3VNCb" data-noaft="1" style="width: 100%; margin-top:0px; margin-bottom:0px" class="Art-hover-opacity">
+      <div class="Art-container Art-white">
+        <p><b>Five Oxen</b></p>
+        <p>Huang, a reputed prime minister of china during the Qing dynasty chose to paint a collection of oxen, which were regarded as a symbol of strength and continuity in Chinese culture. The oxen was also a sacred animals of China and thus effective in bonding with the citizens</p>
+		  <p><button class="Art-button Art-padding-large Art-light-grey Art-border"><b><a href="" target="_blank">READ MORE »</a></b></button></p>
+      </div>
+    </div>
+    <div class="Art-third Art-container">
+      <img src="https://www.comuseum.com/wp-content/uploads/2015/10/wu-guanzhong_water-village-in-jiangnan.jpg" alt="Wu Guanzhong: Water Village in Jiangnan – China Online Museum" jsaction="load:XAeZkd;" jsname="HiaYvf" class="n3VNCb" data-noaft="1" style="width: 100%; margin-top:0px; margin-bottom:0px" class="Art-hover-opacity">
+      <div class="Art-container Art-white">
+        <p><b>Water village in Jiangnan</b></p>
+        <p>This painting from a recent Chinese painter Guanzhong, who is widely known for his peculiar use of great swathes of white spaces, demonstrated a typical water village from a creative dimension. Its central stimuli revolves around the bridge which was common to see in China</p>
+		  <p><button class="Art-button Art-padding-large Art-light-grey Art-border"><b><a href="" target="_blank">READ MORE »</a></b></button></p>
+      </div>
+    </div>
+  </div>
+    </div>
+		    <div class="Art-third Art-center">
+    </div>
+  </div>
+<!-- Fourth Grid -->
+		<div class="Art-row-padding Art-padding-64 Art-container">
+  <div class="Art-content">
+<div class="Art-row-padding">
+    <div class="Art-third Art-container Art-margin-bottom">
+<img src="https://lh6.ggpht.com/Z3JjSx-Us0GAIPYK5lRXg-P-S4keWeYDhniuF2ByZoQ0sn_e-G1SDQrimn4=s1200" alt="Sunrise over the Eastern Sea - FUJISHIMA Takeji — Google Arts &amp;amp; Culture" jsaction="load:XAeZkd;" jsname="HiaYvf" class="n3VNCb" data-noaft="1" style="width: 100%; margin-top:0px; margin-bottom:0px" class="Art-hover-opacity"style="width: 100%; margin-top:0px; margin-bottom:0px" class="Art-hover-opacity">
+      <div class="Art-container Art-light-grey">
+        <p><b>Sunrise over the Eastern Sea</b></p>
+        <p>Fujushima, a prominent art in early 19th century, was tasked to craft a painting for the enthronement of the new emperor. Therefore, Fujushima particulary chose the theme of dawn to highlight the beginning of prospertiy in a new era for Japan with this emperor.</p>
+		  <p><button class="Art-button Art-padding-large Art-white Art-border"><b> <a href="" target="_blank">READ MORE »</a></b></button></p>
+      </div>
+    </div>
+    <div class="Art-third Art-container Art-margin-bottom">
+<img src="https://artdiscovery.info/wp-content/uploads/2013/07/3-IMG_0698.jpg" alt="Packet #4. Japanese Art – Evergreen Art Discovery" jsaction="load:XAeZkd;" jsname="HiaYvf" class="n3VNCb" data-noaft="1" style="width: 98%; margin-top:0px; margin-bottom:0px" class="Art-hover-opacity">
+      <div class="Art-container Art-light-grey">
+        <p><b>The Tiger</b></p>
+        <p>In this print, most likely designed to celebrate the arrival of the Year of the Tiger in 1878, Kyōsai depicts an artist's studio with all the accoutrements of an accomplished painter, including ink, brushes, and rolls of paper. This new styles is crucial for his great success.</p>
+		  <p><button class="Art-button Art-padding-large Art-white Art-border"><b><a href="" target="_blank">READ MORE »</a></b></button></p>
+      </div>
+    </div>
+    <div class="Art-third Art-container">
+		<img src="https://castlefinearts.com/artworks/2794_Fujiyama.jpg" alt="Yoshida, Hiroshi (1876 - 1950), &amp;quot;Fujiyama From Kawaguchi Lake&amp;quot; / Castle  Fine Arts" jsaction="load:XAeZkd;" jsname="HiaYvf" class="n3VNCb" data-noaft="1" style="width: 100%; margin-top:0px; margin-bottom:0px" class="Art-hover-opacity">
+      <div class="Art-container Art-light-grey">
+        <p><b>Fujiyama</b></p>
+        <p>Hiroshi took inspiration from European watercolorists and added Japanese traditional painting techniques to depict scenes of nature. This print shows Mount Fuji from the perspective of Kawaguchi Lake near the mountain's base. This print evokes a sense of peacefulness and Yoshida's connection to nature.</p>
+		  <p><button class="Art-button Art-padding-large Art-white Art-border"><b><a href="" target="_blank">READ MORE »</a></b></button></p>
+      </div>
+    </div>
+  </div>
+    </div>
+		    <div class="Art-third Art-center">
+    </div>
+  </div>
+<!-- Fifth Grid -->
+		<div class="Art-row-padding Art-light-grey Art-padding-64 Art-container">
+  <div class="Art-content">
+<div class="Art-row-padding">
+    <div class="Art-third Art-container Art-margin-bottom">
+		<img src="https://obj.shine.cn/files/2018/02/23/f995b45e-a8fd-403a-b14a-7391a25d6b9b_0.jpg" alt="Travelers Among Mountains and Streams - SHINE News" jsaction="load:XAeZkd;" jsname="HiaYvf" class="n3VNCb" data-noaft="1" style="width: 100%; margin-top:0px; margin-bottom:0px" class="Art-hover-opacity">
+      <div class="Art-container Art-white">
+        <p><b>Travelers among mountains and streams</b></p>
+        <p>This painting developped by a nature lover was iconic to represent the mass migration towards mountainous areas of China during unstable political upheavals during the song dynasty. This art work captures the underlying beauty of scenic landscape of china in great beauty.</p>
+		  <p><button class="Art-button Art-padding-large Art-light-grey Art-border"><a href="" target="_blank"><b>READ MORE »</b></a></button></p>
+      </div>
+    </div>
+    <div class="Art-third Art-container Art-margin-bottom">
+		<img src="Asian%201.png" style="width:100%; margin-top:5px; margin-bottom:0px" class="Art-hover-opacity">
+      <div class="Art-container Art-white">
+        <p><b>Moon Viewing</b></p>
+        <p>This moon viewing painting highlights a panoramic view of the dynamic and vibrant setting of the valley. Its gradual incline within the altiude throughout the painting is vital to capture the beauty of chinese towns and village and demonstrate its spirit and livelihood.</p>
+		  <p><button class="Art-button Art-padding-large Art-light-grey Art-border"><b><a href="" target="_blank">READ MORE »</a></b></button></p>
+      </div>
+    </div>
+    <div class="Art-third Art-container">
+     <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Bharat_Mata_by_Abanindranath_Tagore.jpg" alt="Bharat Mata (painting) - Wikipedia" jsaction="load:XAeZkd;" jsname="HiaYvf" class="n3VNCb" data-noaft="1" style="width: 102%; margin-top:15px; margin-bottom:0px" class="Art-hover-opacity">
+      <div class="Art-container Art-white">
+        <p><b>Bharat Mata</b></p>
+        <p>Bharat Mata is a spiritual painting designed to captivate and symbolize the Indian Godess, Bharat Mata. This particular painting leans upon lightning and shades to illuminate the godess and instil the theme of godly power and religion to indican citizens.</p>
+		  <p><button class="Art-button Art-padding-large Art-light-grey Art-border"><b><a href="" target="_blank">READ MORE »</a></b></button></p>
+      </div>
+    </div>
+  </div>
+    </div>
+		    <div class="Art-third Art-center">
+    </div>
+  </div>
+
+<footer>
+<div class="Art-container Art-black Art-center Art-opacity Art-padding-64">
+    <h1 class="Art-margin Art-xlarge">"Art is not what you see, it is what you make others see" - Edgar Degas</h1>
+</div>
+
+</footer>
+
+
+<!-- Modal for full size images on click-->
+<div id="modal01" class="Art-modal Art-black" onclick="this.style.display='none'">
+  <span class="Art-button Art-large Art-black Art-display-topright" title="Close Modal Image"><i class="fa fa-remove"></i></span>
+  <div class="Art-modal-content Art-animate-zoom Art-center Art-transparent Art-padding-64">
+    <img id="img01" class="Art-image">
+    <p id="caption" class="Art-opacity Art-large"></p>
+  </div>
+</div>
+
+<script>
+// Used to toggle the menu on small screens when clicking on the menu button
+function myFunction() {
+    var x = document.getElementById("navDemo");
+    if (x.className.indexOf("Art-show") == -1) {
+        x.className += " Art-show";
+    } else { 
+        x.className = x.className.replace(" Art-show", "");
+    }
+}
+	
+// Modal Image Gallery
+function onClick(element) {
+  document.getElementById("img01").src = element.src;
+  document.getElementById("modal01").style.display = "block";
+  var captionText = document.getElementById("caption");
+  captionText.innerHTML = element.alt;
+}
+</script>
+</html>

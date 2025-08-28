@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html>
+<title> Art Gallery</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="Gallery.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+body,h1,h2,h3,h4,h5,h6 {font-family: "Lato", sans-serif}
+.Art-bar,h1,button {font-family: "Montserrat", sans-serif}
+.fa-anchor,.fa-coffee {font-size:200px}
+	
+	.dropdown {
+  float: left;
+  overflow: hidden;
+}
+
+.dropdown .dropbtn {
+  font-size: 16px;  
+  border: none;
+  outline: none;
+  color: black;
+  padding: 14px 16px;
+  background-color: white;
+  font-family: inherit;
+  margin: 0;
+}
+
+.navbar a:hover, .dropdown:hover .dropbtn {
+  background-color: white;
+	color: black
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f6c5c5;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  float: none;
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.dropdown-content a:hover {
+  background-color: #8fd3fe;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+.slider {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 25px;
+  background: #d3d3d3;
+  outline: none;
+  opacity: 0.7;
+  -webkit-transition: .2s;
+  transition: opacity .2s;
+}
+
+.slider:hover {
+  opacity: 1;
+}
+
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 25px;
+  height: 25px;
+  background: #04AA6D;
+  cursor: pointer;
+}
+
+.slider::-moz-range-thumb {
+  width: 25px;
+  height: 25px;
+  background: #04AA6D;
+  cursor: pointer;
+}
+</style>
+<body>
+
+<!-- Navbar -->	
+<div class="Art-top">
+	  <div class="Art-bar Art-red Art-card Art-left-align Art-large">
+		  <a class="Art-bar-item Art-button Art-hide-medium Art-hide-large Art-right Art-padding-large Art-hover-white Art-large Art-red" href="javascript:void(0);" onclick="myFunction()" title="Toggle Navigation Menu"><i class="fa fa-bars"></i></a>
+    <a href="Home%20Page.html" class="Art-bar-item Art-button Art-hide-small Art-padding-large Art-hover-white">Home</a>
+		  <div class="dropdown">
+    <button class="dropbtn Art-hide-small" style="width:160.1px"><text style="font-size:16.5px">Art Gallery</text>          
+      <i class="fa fa-caret-down"></i>
+    </button>
+    <div class="dropdown-content">
+  <a href="Asia.html">Asia</a>
+		<a href="Europe.html">Europe</a>
+      <a href="North%20America.html">America</a>
+		<a href="North%20America.html">Oceania</a>
+		<a href="North%20America.html">Africa</a>
+    </div>
+  </div> 
+  <a href="Art%20Exhibitions.html" class="Art-bar-item Art-button Art-hide-small Art-padding-large Art-hover-white">Exhibtions</a>
+		  <a href="About.html" class="Art-bar-item Art-button Art-hide-small Art-padding-large Art-hover-white">About</a>
+		  <a href="Contact%20us.html" class="Art-bar-item Art-button Art-hide-small Art-padding-large Art-hover-white">Contact</a>
+		    
+  
+</div>
+	</div>
+
+  <!-- Navbar on small screens -->
+  <div id="navDemo" class="Art-bar-block Art-white Art-hide Art-hide-large Art-hide-medium">
+    <a href="Home%20Page.html" class="Art-bar-item Art-button Art-padding-large">Home</a>
+	      <a href="Home%20Page.html" class="Art-bar-item Art-button Art-padding-large">Home</a>
+    <a href="" class="Art-bar-item Art-button Art-padding-large">Art Gallery</a>
+    <a href="Art%20Exhibitions.html" class="Art-bar-item Art-button Art-padding-large">Exhibitions</a>
+    <a href="About.html" class="Art-bar-item Art-button Art-padding-large">About</a>
+	<a href="Contact%20us.html" class="Art-bar-item Art-button Art-padding-large">Contact us</a>
+  </div>
+
+<!-- Header -->
+<header class="Art-container Art-red Art-center" style="padding:128px 16px">
+  <h1 class="Art-margin Art-jumbo">NORTH AMERICAN ART</h1>
+  <p class="Art-xlarge">Celebrating beautiful Artworks from the most advanced continent this International day!</p>
+  <button class="Art-button Art-black Art-padding-large Art-large Art-margin-top">Explore North America</button>
+</header>
+	
+<!-- First Grid -->
+<div class="Art-row-padding Art-light-grey Art-padding-64 Art-container">
+  <div class="Art-content">
+    <div class="Art-third Art-center">
+    </div>
+<h1>North American Artworks</h1>
+      <h5>A true artist is not one who is inspired but one who inspires others - Salvador Dali</h5>
+      <p class="Art-text-grey"> Scroll below to explore deeper into the innovative artworks of North America</p>
+    </div>
+  </div>
+	
+<!-- Second Grid -->
+<div class="Art-row-padding Art-padding-64 Art-container">
+  <div class="Art-content">
+<div class="Art-row-padding">
+    <div class="Art-third Art-container Art-margin-bottom">
+      <img src="/Artimages/mountains.jpg" alt="Norway" style="width:100%" class="Art-hover-opacity">
+      <div class="Art-container Art-white">
+        <p><b>Lorem Ipsum</b></p>
+        <p>Praesent tincidunt sed tellus ut rutrum. Sed vitae justo condimentum, porta lectus vitae, ultricies congue gravida diam non fringilla.</p>
+      </div>
+    </div>
+    <div class="Art-third Art-container Art-margin-bottom">
+      <img src="/Artimages/lights.jpg" alt="Norway" style="width:100%" class="Art-hover-opacity">
+      <div class="Art-container Art-white">
+        <p><b>Lorem Ipsum</b></p>
+        <p>Praesent tincidunt sed tellus ut rutrum. Sed vitae justo condimentum, porta lectus vitae, ultricies congue gravida diam non fringilla.</p>
+      </div>
+    </div>
+    <div class="Art-third Art-container">
+      <img src="/Artimages/nature.jpg" alt="Norway" style="width:100%" class="Art-hover-opacity">
+      <div class="Art-container Art-white">
+        <p><b>Lorem Ipsum</b></p>
+        <p>Praesent tincidunt sed tellus ut rutrum. Sed vitae justo condimentum, porta lectus vitae, ultricies congue gravida diam non fringilla.</p>
+      </div>
+    </div>
+  </div>
+    </div>
+
+    <div class="Art-third Art-center">
+    </div>
+  </div>
+	
+<!-- Third Grid -->
+	<div class="Art-row-padding Art-light-grey Art-padding-64 Art-container">
+  <div class="Art-content">
+<div class="Art-row-padding">
+    <div class="Art-third Art-container Art-margin-bottom">
+      <img src="/Artimages/mountains.jpg" alt="Norway" style="width:100%" class="Art-hover-opacity">
+      <div class="Art-container Art-white">
+        <p><b>Lorem Ipsum</b></p>
+        <p>Praesent tincidunt sed tellus ut rutrum. Sed vitae justo condimentum, porta lectus vitae, ultricies congue gravida diam non fringilla.</p>
+      </div>
+    </div>
+    <div class="Art-third Art-container Art-margin-bottom">
+      <img src="/Artimages/lights.jpg" alt="Norway" style="width:100%" class="Art-hover-opacity">
+      <div class="Art-container Art-white">
+        <p><b>Lorem Ipsum</b></p>
+        <p>Praesent tincidunt sed tellus ut rutrum. Sed vitae justo condimentum, porta lectus vitae, ultricies congue gravida diam non fringilla.</p>
+      </div>
+    </div>
+    <div class="Art-third Art-container">
+      <img src="/Artimages/nature.jpg" alt="Norway" style="width:100%" class="Art-hover-opacity">
+      <div class="Art-container Art-white">
+        <p><b>Lorem Ipsum</b></p>
+        <p>Praesent tincidunt sed tellus ut rutrum. Sed vitae justo condimentum, porta lectus vitae, ultricies congue gravida diam non fringilla.</p>
+      </div>
+    </div>
+  </div>
+    </div>
+		    <div class="Art-third Art-center">
+    </div>
+  </div>
+<!-- Fourth Grid -->
+		<div class="Art-row-padding Art-padding-64 Art-container">
+  <div class="Art-content">
+<div class="Art-row-padding">
+    <div class="Art-third Art-container Art-margin-bottom">
+      <img src="/Artimages/mountains.jpg" alt="Norway" style="width:100%" class="Art-hover-opacity">
+      <div class="Art-container Art-white">
+        <p><b>Lorem Ipsum</b></p>
+        <p>Praesent tincidunt sed tellus ut rutrum. Sed vitae justo condimentum, porta lectus vitae, ultricies congue gravida diam non fringilla.</p>
+      </div>
+    </div>
+    <div class="Art-third Art-container Art-margin-bottom">
+      <img src="/Artimages/lights.jpg" alt="Norway" style="width:100%" class="Art-hover-opacity">
+      <div class="Art-container Art-white">
+        <p><b>Lorem Ipsum</b></p>
+        <p>Praesent tincidunt sed tellus ut rutrum. Sed vitae justo condimentum, porta lectus vitae, ultricies congue gravida diam non fringilla.</p>
+      </div>
+    </div>
+    <div class="Art-third Art-container">
+      <img src="/Artimages/nature.jpg" alt="Norway" style="width:100%" class="Art-hover-opacity">
+      <div class="Art-container Art-white">
+        <p><b>Lorem Ipsum</b></p>
+        <p>Praesent tincidunt sed tellus ut rutrum. Sed vitae justo condimentum, porta lectus vitae, ultricies congue gravida diam non fringilla.</p>
+      </div>
+    </div>
+  </div>
+    </div>
+		    <div class="Art-third Art-center">
+    </div>
+  </div>
+<!-- Fifth Grid -->
+		<div class="Art-row-padding Art-light-grey Art-padding-64 Art-container">
+  <div class="Art-content">
+<div class="Art-row-padding">
+    <div class="Art-third Art-container Art-margin-bottom">
+      <img src="/Artimages/mountains.jpg" alt="Norway" style="width:100%" class="Art-hover-opacity">
+      <div class="Art-container Art-white">
+        <p><b>Lorem Ipsum</b></p>
+        <p>Praesent tincidunt sed tellus ut rutrum. Sed vitae justo condimentum, porta lectus vitae, ultricies congue gravida diam non fringilla.</p>
+      </div>
+    </div>
+    <div class="Art-third Art-container Art-margin-bottom">
+      <img src="/Artimages/lights.jpg" alt="Norway" style="width:100%" class="Art-hover-opacity">
+      <div class="Art-container Art-white">
+        <p><b>Lorem Ipsum</b></p>
+        <p>Praesent tincidunt sed tellus ut rutrum. Sed vitae justo condimentum, porta lectus vitae, ultricies congue gravida diam non fringilla.</p>
+      </div>
+    </div>
+    <div class="Art-third Art-container">
+      <img src="/Artimages/nature.jpg" alt="Norway" style="width:100%" class="Art-hover-opacity">
+      <div class="Art-container Art-white">
+        <p><b>Lorem Ipsum</b></p>
+        <p>Praesent tincidunt sed tellus ut rutrum. Sed vitae justo condimentum, porta lectus vitae, ultricies congue gravida diam non fringilla.</p>
+      </div>
+    </div>
+  </div>
+    </div>
+		    <div class="Art-third Art-center">
+    </div>
+  </div>
+
+
+<div class="Art-container Art-black Art-center Art-opacity Art-padding-64">
+    <h1 class="Art-margin Art-xlarge">Quote of the day: live life</h1>
+</div>
+
+<!-- Footer -->
+<footer class="Art-container Art-padding-64 Art-center Art-opacity">  
+  <div class="Art-xlarge Art-padding-32">
+    <i class="fa fa-facebook-official Art-hover-opacity"></i>
+    <i class="fa fa-instagram Art-hover-opacity"></i>
+    <i class="fa fa-snapchat Art-hover-opacity"></i>
+    <i class="fa fa-pinterest-p Art-hover-opacity"></i>
+    <i class="fa fa-twitter Art-hover-opacity"></i>
+    <i class="fa fa-linkedin Art-hover-opacity"></i>
+ </div>
+</footer>
+
+<script>
+// Used to toggle the menu on small screens when clicking on the menu button
+function myFunction() {
+    var x = document.getElementById("navDemo");
+    if (x.className.indexOf("Art-show") == -1) {
+        x.className += " Art-show";
+    } else { 
+        x.className = x.className.replace(" Art-show", "");
+    }
+}
+</script>
+
+</body>
+
+
+</html>

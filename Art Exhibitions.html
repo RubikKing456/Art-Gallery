@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html>
+<title> Art Gallery</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="Gallery.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+body,h1,h2,h3,h4,h5,h6 {font-family: "Lato", sans-serif}
+.Art-bar,h1,button {font-family: "Montserrat", sans-serif}
+.fa-anchor,.fa-coffee {font-size:200px}
+	
+	.dropdown {
+  float: left;
+  overflow: hidden;
+}
+
+.dropdown .dropbtn {
+  font-size: 16px;  
+  border: none;
+  outline: none;
+  color: white;
+  padding: 14px 16px;
+  background-color: inherit;
+  font-family: inherit;
+  margin: 0;
+}
+
+.navbar a:hover, .dropdown:hover .dropbtn {
+  background-color: white;
+	color: black
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f6c5c5;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  float: none;
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.dropdown-content a:hover {
+  background-color: #8fd3fe;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+.slider {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 25px;
+  background: #d3d3d3;
+  outline: none;
+  opacity: 0.7;
+  -webkit-transition: .2s;
+  transition: opacity .2s;
+}
+
+.slider:hover {
+  opacity: 1;
+}
+
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 25px;
+  height: 25px;
+  background: #04AA6D;
+  cursor: pointer;
+}
+
+.slider::-moz-range-thumb {
+  width: 25px;
+  height: 25px;
+  background: #04AA6D;
+  cursor: pointer;
+}
+</style>
+<body>
+
+<!-- Navbar -->	
+<div class="Art-top">
+	  <div class="Art-bar Art-red Art-card Art-left-align Art-large">
+		  <a class="Art-bar-item Art-button Art-hide-medium Art-hide-large Art-right Art-padding-large Art-hover-white Art-large Art-red" href="javascript:void(0);" onclick="myFunction()" title="Toggle Navigation Menu"><i class="fa fa-bars"></i></a>
+    <a href="Home%20Page.html" class="Art-bar-item Art-button Art-hide-small Art-padding-large Art-hover-white">Home</a>
+		  <div class="dropdown">
+    <button class="dropbtn Art-hide-small" style="width:160.1px"><text style="font-size:16.5px">Art Gallery</text>          
+      <i class="fa fa-caret-down"></i>
+    </button>
+    <div class="dropdown-content">
+<a href="Asia.html">Asia</a>
+		<a href="Europe.html">Europe</a>
+      <a href="North%20America.html">America</a>
+		<a href="North%20America.html">Oceania</a>
+		<a href="North%20America.html">Africa</a>
+    </div>
+  </div> 
+  <a href="Art%20Exhibitions.html" class="Art-bar-item Art-button Art-hide-small Art-padding-large Art-white">Exhibtions</a>
+		  <a href="About.html" class="Art-bar-item Art-button Art-hide-small Art-padding-large Art-hover-white">About</a>
+		  <a href="Contact%20us.html" class="Art-bar-item Art-button Art-hide-small Art-padding-large Art-hover-white">Contact</a>
+		    
+  
+</div>
+	</div>
+
+  <!-- Navbar on small screens -->
+  <div id="navDemo" class="Art-bar-block Art-white Art-hide Art-hide-large Art-hide-medium">
+    <a href="Home%20Page.html" class="Art-bar-item Art-button Art-padding-large">Home</a>
+	      <a href="Home%20Page.html" class="Art-bar-item Art-button Art-padding-large">Home</a>
+    <a href="" class="Art-bar-item Art-button Art-padding-large">Art Gallery</a>
+    <a href="Art%20Exhibitions.html" class="Art-bar-item Art-button Art-padding-large">Exhibitions</a>
+    <a href="About.html" class="Art-bar-item Art-button Art-padding-large">About</a>
+	<a href="Contact%20us.html" class="Art-bar-item Art-button Art-padding-large">Contact us</a>
+  </div>
+	
+<!-- Header -->
+<header class="Art-container Art-red Art-center" style="padding:128px 16px">
+  <h1 class="Art-margin Art-jumbo">Global Artistic Events</h1>
+  <p class="Art-xlarge">Participate in these various events to make lasting memories and experience ultimate satisfaction.</p>
+</header>
+
+	
+<!-- First Grid -->
+	<div class="Art-row-padding Art-light-grey Art-padding-64 Art-container">
+  <div class="Art-content">
+    <div class="Art-third Art-center">
+    </div>
+<h1>
+	<img src="https://offloadmedia.feverup.com/secretldn.com/wp-content/uploads/2020/01/18082043/Art-exhibitions-30.jpg" alt="Art Exhibitions In London: Everything You&amp;#39;ve Got To See In 2022" jsaction="load:XAeZkd;" jsname="HiaYvf" class="n3VNCb" data-noaft="1" style="width: 423px; height: 284.667px; margin-right: 30px;" style="text-align:right"; img align="left"> 
+	Upcoming Art Exhibitions</h1>
+      <h5 style="text-align:left; img align=right"> The earth without art is just eh. - Demetri Martin</h5>
+      <p class="Art-text-grey" style="text-align:left; img align=right"> With slow recovery of the pandemic, numerous art museums and art exhibitions are re-opening and welcoming avid artists and citizens to explore contemporary arts. These art galleries and museums are adapting to make your experience more immersive and memorable whilst respecting the social and health regulations. Feel free to visit these art exhibitions that may or may not be happening in the vicinity of your location by registering yourself on the website. </p>
+	  Remember to book quickly and grab those final spots on offer!
+    </div>
+  </div>
+	
+	<!-- Second Grid -->
+<div class="Art-row-padding Art-padding-64 Art-container">
+  <div class="Art-content">
+    <div>
+		
+      <h1>Worldwide Exhibitions</h1>
+      <h5>Art events are happening in all corners of the world, avail these life changing oppurtunities by visiting any of the following exhibitions. </h5>
+<img src="Exhibitions%20world%20map.png" alt="Multicolored simplified world map divided Vector Image" jsaction="load:XAeZkd;" jsname="HiaYvf" class="n3VNCb" data-noaft="1" style="width: 90%; margin-left: 50px;">
+      <p class="Art-text-grey"> Register below if you see an art exhibition scheduled in proximity of your location!</p>
+    </div>
+
+
+  </div>
+</div>
+
+<!-- Third Grid -->
+	<div class="Art-row-padding Art-light-grey Art-padding-64 Art-container">
+  <div class="Art-content">
+    
+           <h1 class="Art-center">EXHIBITION DATES</h1>
+	  <p class="Art-opacity Art-center"><i>Remember to pay for your ticket!</i></p><br>
+   
+<div class="Art-two-third">
+      <ul class="Art-ul Art-border Art-white Art-text-grey">
+        <li class="Art-padding Art-margin-left"><text style="text-align: center">January</text><span class="Art-tag Art-red Art-right Art-margin-left">Fully booked</span></li>
+        <li class="Art-padding Art-margin-left">February <span class="Art-tag Art-red Art-right Art-margin-left">Fully booked</span></li>
+        <li class="Art-padding Art-margin-left">March <span class="Art-badge Art-green Art-right Art-margin-right">3</span></li>
+      </ul>
+<!--March-->
+      <div class="Art-row-padding Art-padding-32" style="margin:0 -16px">
+        <div class="Art-third Art-margin-bottom">
+          <img src="https://www.noguchi.org/wp-content/uploads/2019/09/NOGUCHI_inst_2015_v10_web-1600x1124.jpg" alt="Isamu Noguchi: Variations at Pace Gallery - The Noguchi Museum" jsaction="load:XAeZkd;" jsname="HiaYvf" class="n3VNCb" data-noaft="1" style="width: 95%; margin-left:10px;">
+          <div class="Art-container Art-white">
+            <p><b>London - Noguchi Galleries</b></p>
+            <p class="Art-opacity">Sat March 5 2022</p>
+            <p>An exhibition celebrating transnational sculpting of Japanese American Artist, Isamu Noguchi (1904-1988), one of the most experimental and pioneering artists of the 20th century.</p>
+            <button class="Art-button Art-black Art-margin-bottom" onclick="document.getElementById('ticketModal').style.display='block'">Buy Tickets</button>
+          </div>
+        </div>
+        <div class="Art-third Art-margin-bottom">
+			<img src="https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_800,h_533/https://whatson.ae/wp-content/uploads/2020/09/World-Art-Dubai-.jpg" alt="Get your hands on some affordable works of art at World Art Dubai" jsaction="load:XAeZkd;" jsname="HiaYvf" class="n3VNCb" data-noaft="1" style="width: 100%; margin: 0px;">
+          <div class="Art-container Art-white">
+            <p><b>Dubai - WAD exhibtions</b></p>
+            <p class="Art-opacity">March 16-19 2022</p>
+            <p>Under this year’s theme of ‘Unplug Yourself’, World Art Dubai will offer visitors a chance to reconnect with themselves while exploring an exciting world of innovative and modern art.</p>
+            <button class="Art-button Art-black Art-margin-bottom" onclick="document.getElementById('ticketModal').style.display='block'">Buy Tickets</button>
+          </div>
+        </div>
+        <div class="Art-third Art-margin-bottom">
+			<img src="San%20Francisco.png" jsaction="load:XAeZkd;" jsname="HiaYvf" class="n3VNCb" data-noaft="1" style="width: 100%; margin: 0px;">
+          <div class="Art-container Art-white">
+            <p><b>San Francisco - Fine Arts Museum</b></p>
+            <p class="Art-opacity">March 28 2022</p>
+            <p>The fine arts museum are all set to exhibit a wide range of paintings originating from different eras, this will offer viewers to witness the gradual evolution of styles art throughout history.</p>
+            <button class="Art-button Art-black Art-margin-bottom" onclick="document.getElementById('ticketModal').style.display='block'">Buy Tickets</button>
+          </div>
+        </div>
+      </div>
+    </div>
+		</div>
+
+<!--April-->
+		<div class="Art-content">
+		<div class="Art-two-third">
+		 <ul class="Art-ul Art-border Art-white Art-text-grey">
+		<li class="Art-padding Art-margin-left">April<span class="Art-badge Art-green Art-right Art-margin-right">5</span></li>
+      </ul>
+      <div class="Art-row-padding Art-padding-32" style="margin:0 -16px">
+        <div class="Art-third Art-margin-bottom">
+          <img src="https://thumbs.dreamstime.com/b/inside-louvre-museum-musee-du-louvre-paris-mar-march-paris-france-39941358.jpg" alt="Inside the Louvre Museum (Musee Du Louvre) Editorial Stock Photo - Image of  design, european: 39941358" jsaction="load:XAeZkd;" jsname="HiaYvf" class="n3VNCb" data-noaft="1" style="width: 100%; margin: 0px;">
+          <div class="Art-container Art-white">
+            <p><b>Paris - Louvre</b></p>
+            <p class="Art-opacity">Mon April 4 2022</p>
+            <p>Louvre, the capital of European art, has once again opened doors to visitors from all over Europe to delve into a mix of cultural and historic art while displaying culturally rich artworks.</p>
+            <button class="Art-button Art-black Art-margin-bottom" onclick="document.getElementById('ticketModal').style.display='block'">Buy Tickets</button>
+          </div>
+        </div>
+        <div class="Art-third Art-margin-bottom">
+          <img src="https://theculturetrip.com/wp-content/uploads/2018/03/6790576247_94fcd98781_b.jpg" alt="10 Must-Visit Museums In Rio De Janeiro, Brazil" jsaction="load:XAeZkd;" jsname="HiaYvf" class="n3VNCb" data-noaft="1" style="width: 100%; margin: 0px;">
+          <div class="Art-container Art-white">
+            <p><b>Rio de Janiero- Rio Art Museum</b></p>
+            <p class="Art-opacity">Sun April 10 2022</p>
+            <p>Exhibitions draw from the museum’s permanent collection of roughly 3,000 works of Brazilian and international art. Its carefully executed transfusion of world culture becomes a sight to hold for tourists.</p>
+            <button class="Art-button Art-black Art-margin-bottom" onclick="document.getElementById('ticketModal').style.display='block'">Buy Tickets</button>
+          </div>
+        </div>
+        <div class="Art-third Art-margin-bottom">
+          <img src="https://files.ocula.com/anzax/5e/5e2b8467-08b9-41de-8c65-7df9bea5fe86_1080_720.jpg" alt="Zhao Yao, &amp;#39;Breathing The Universe&amp;#39; at Commune, Beijing, China on 8 Jan–5  Mar 2022 | Ocula" jsaction="load:XAeZkd;" jsname="HiaYvf" class="n3VNCb" data-noaft="1" style="width: 100%; margin: 0px;">
+          <div class="Art-container Art-white">
+            <p><b>Beijing - Yao Zhao: breathing the universe</b></p>
+            <p class="Art-opacity">Fri April 15 2022</p>
+            <p>Yao Zhao - breathing the universe is another artistic gem housing an impressive collection of contemporary artworks that interwine conventional and ancient techniques such as interlocking strips. </p>
+            <button class="Art-button Art-black Art-margin-bottom" onclick="document.getElementById('ticketModal').style.display='block'">Buy Tickets</button>
+          </div>
+        </div>
+		  <div class="Art-third Art-margin-bottom">
+			  <img src="https://images.squarespace-cdn.com/content/v1/543c1be0e4b067de38e51083/1540856505685-G5F85OK6XC70CMML9HDE/fullsizeoutput_58dc.jpeg?format=1500w" alt="Purple House Gallery- Contact Purple House Gallery" jsaction="load:XAeZkd;" jsname="HiaYvf" class="n3VNCb" data-noaft="1" style="width: 100%; margin: 0px;">
+          <div class="Art-container Art-white">
+            <p><b>Sydney - The Purple House</b></p>
+            <p class="Art-opacity">Sat April 23 2022</p>
+            <p>The Purple House is an art gallery dedicated solely for Australian Aboriginals and their peculiar culture. The paintings on disply has become iconic and symbolic for the cultural heritage of Australia.</p>
+            <button class="Art-button Art-black Art-margin-bottom" onclick="document.getElementById('ticketModal').style.display='block'">Buy Tickets</button>
+          </div>
+        </div>
+        <div class="Art-third Art-margin-bottom">
+			<img src="http://francoisxaviergbre.com/wp-content/uploads/2020/11/AP_200214_001-1024x682.jpeg" alt="FRANÇOIS-XAVIER GBRÉ | Investec Cape Town Art Fair" jsaction="load:XAeZkd;" jsname="HiaYvf" class="n3VNCb" data-noaft="1" style="width: 100%; margin: 0px;">
+          <div class="Art-container Art-white">
+            <p><b>Cape Town - Cape Town Art Fair</b></p>
+            <p class="Art-opacity">Wed April 27 2022</p>
+            <p>The Cape-town art fair has become one of the leading art exhibitions in whole of Africa and has been exhibiting fascinating and creative artworks tailored by artists all over the continent. </p>
+            <button class="Art-button Art-black Art-margin-bottom" onclick="document.getElementById('ticketModal').style.display='block'">Buy Tickets</button>
+          </div>
+        </div>
+      </div>
+    </div>
+		</div>
+		<!--May-->
+		<div class="Art-content">
+		<div class="Art-two-third">
+		 <ul class="Art-ul Art-border Art-white Art-text-grey">
+		<li class="Art-padding Art-margin-left">May <span class="Art-tag Art-yellow Art-right Art-margin-lef">Yet to be scheduled</span></li>
+      </ul>
+			</div>
+		</div>
+		
+  <!-- Ticket Modal -->
+  <div id="ticketModal" class="Art-modal">
+	  
+    <div class="Art-modal-content Art-animate-top Art-card-4">
+      <header class="Art-container Art-teal Art-center Art-padding-32"> 
+        <span onclick="document.getElementById('ticketModal').style.display='none'" 
+       class="Art-button Art-teal Art-xlarge Art-display-topright">×</span>
+        <h2 class="Art-wide"><i class="fa fa-suitcase Art-margin-right"></i>Tickets</h2>
+      </header>
+      <div class="Art-container">
+		  
+        <p><label><i class="fa fa-shopping-cart"></i> Tickets, $10 per person</label></p>
+        <input class="Art-input Art-border" type="text" placeholder="How many?">
+        <p><label><i class="fa fa-user"></i> Send To</label></p>
+        <input class="Art-input Art-border" type="text" placeholder="Enter email">
+		
+		  <button class="Art-button Art-block Art-teal Art-padding-16 Art-section Art-right" onclick="document.getElementById('PaymentModal').style.display='block'">PAY <i class="fa fa-check"></i></button>
+		 
+		</div>
+        <button class="Art-button Art-red Art-section" onclick="document.getElementById('ticketModal').style.display='none'">Close <i class="fa fa-remove"></i></button>
+      
+    </div>
+  </div>
+	
+		<!-- Payment Modal -->
+  <div id="PaymentModal" class="Art-modal">
+	  
+    <div class="Art-modal-content Art-animate-top Art-card-4">
+      <header class="Art-container Art-teal Art-center Art-padding-32"> 
+        <span onclick="document.getElementById('PaymentModal').style.display='none'" 
+       class="Art-button Art-teal Art-xlarge Art-display-topright">×</span>
+        <h2 class="Art-wide"><i class="fa fa-suitcase Art-margin-right"></i>Tickets</h2>
+      </header>
+      <div class="Art-container">
+		  <br> <br> <br> <br> <br>
+		  <h2>Thank you for registering, check your emails for payment</h2>
+		    <br> <br> <br> <br> 
+		</div>
+        <button class="Art-button Art-red Art-section" onclick="document.getElementById('PaymentModal').style.display='none'">Close <i class="fa fa-remove"></i></button>
+      
+    </div>
+  </div>
+
+  </div>
+</div>
+
+
+</div>
+
+<div class="Art-container Art-black Art-center Art-opacity Art-padding-64">
+    <h1 class="Art-margin Art-xlarge">"Every artist was first an amateur" - Ralph Waldo Emerson</h1>
+</div>
+
+<script>
+document.getElementById("demo").addEventListener("click", myFunction);
+
+function myFunction() {
+  document.getElementById("demo").innerHTML = "Thank you for registring, check your email to pay";
+}
+</script>
+
+<script>
+// Used to toggle the menu on small screens when clicking on the menu button
+function myFunction() {
+    var x = document.getElementById("navDemo");
+    if (x.className.indexOf("Art-show") == -1) {
+        x.className += " Art-show";
+    } else { 
+        x.className = x.className.replace(" Art-show", "");
+    }
+}
+</script>
+
+</body>
+
+</html>
